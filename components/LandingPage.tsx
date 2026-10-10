@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
+import DemoProjects from "./DemoProjects";
 import {
   Cpu,
   Globe,
@@ -66,8 +67,8 @@ const Navbar = ({ dict, lang }: { dict: Dictionary, lang: string }) => {
                 MIRUTEC
               </span>
             </div>
-            <div className="hidden md:block">
-              <div className="ml-10 flex items-baseline space-x-8">
+            <div className="hidden lg:block">
+              <div className="ml-6 flex items-baseline space-x-3">
                 {Object.entries(dict.nav.items).map(([key, label]) => (
                   <a key={key} href={`#${key}`} className="group relative text-gray-300 hover:text-white transition-colors px-3 py-2 text-sm font-medium">
                     {label as string}
@@ -91,7 +92,7 @@ const Navbar = ({ dict, lang }: { dict: Dictionary, lang: string }) => {
                 </motion.a>
               </div>
             </div>
-            <div className="-mr-2 flex md:hidden">
+            <div className="-mr-2 flex lg:hidden">
               <button onClick={() => setIsOpen(!isOpen)} className="text-gray-400 hover:text-white p-2">
                 {isOpen ? <X /> : <Menu />}
               </button>
@@ -102,11 +103,11 @@ const Navbar = ({ dict, lang }: { dict: Dictionary, lang: string }) => {
           <motion.div
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
-            className="md:hidden bg-black/95 backdrop-blur-xl border-b border-white/10 overflow-hidden"
+            className="lg:hidden bg-black/95 backdrop-blur-xl border-b border-white/10 overflow-hidden"
           >
             <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3">
               {Object.entries(dict.nav.items).map(([key, label]) => (
-                <a key={key} href={`#${key}`} className="text-gray-300 hover:text-primary block px-3 py-2 rounded-md text-base font-medium">
+                <a key={key} href={`#${key}`} onClick={() => setIsOpen(false)} className="text-gray-300 hover:text-primary block px-3 py-2 rounded-md text-base font-medium">
                   {label as string}
                 </a>
               ))}
@@ -399,6 +400,7 @@ export default function LandingPage({ dict, lang }: { dict: Dictionary, lang: st
       <Navbar dict={dict} lang={lang} />
       <Hero dict={dict} />
       <Services dict={dict} />
+      <DemoProjects dict={dict.demos} />
       <TechStack dict={dict} />
       <Contact dict={dict} />
       <Footer dict={dict} />

@@ -2,6 +2,7 @@
   "nav": {
     "items": {
         "services": "Services",
+        "demos": "Demos",
         "technology": "Technology",
         "contact": "Contact"
     },
@@ -45,6 +46,35 @@
         "description": "We unify your platforms (CRM, ERP, Databases) into a coherent digital ecosystem."
       }
     ]
+  },
+  "demos": {
+    "eyebrow": "INTERACTIVE EXPERIENCES",
+    "title_prefix": "Demo",
+    "title_highlight": "projects",
+    "description": "Explore our 3D demos and discover new ways to visualize, control, and connect your business.",
+    "badge": "Interactive demo",
+    "cta": "Explore demo",
+    "newTab": "Opens in a new tab",
+    "projects": {
+      "restaurant": {
+        "category": "OPERATIONS · RESTAURANTS",
+        "description": "A restaurant in motion: follow orders, coordinate the kitchen, and explore table attention in a 3D simulation.",
+        "imageAlt": "Screenshot of the Mirutec 3D restaurant with tables, kitchen, and order widgets",
+        "tags": ["3D simulation", "Orders", "Table attention"]
+      },
+      "smarthome": {
+        "category": "IoT · SMART HOME",
+        "description": "Tour a 3D home and explore lighting controls, home access, and energy consumption indicators.",
+        "imageAlt": "Screenshot of the Mirutec 3D smart home with controls and energy indicators",
+        "tags": ["3D home", "Lighting", "Energy"]
+      },
+      "smartcar": {
+        "category": "IoT · MOBILITY",
+        "description": "Explore a 3D electric vehicle with simulated telemetry, car controls, and a diagnostic dashboard.",
+        "imageAlt": "Screenshot of the Mirutec 3D electric vehicle with telemetry, map, and diagnostics",
+        "tags": ["3D vehicle", "Telemetry", "Diagnostics"]
+      }
+    }
   },
   "techConnect": {
     "title": "POWERED BY WORLD-CLASS TECHNOLOGY"
