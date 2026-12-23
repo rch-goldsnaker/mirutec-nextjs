@@ -1,19 +1,22 @@
 {
   "nav": {
     "items": {
-        "services": "Servicios",
-        "demos": "Demos",
-        "technology": "Tecnología",
-        "contact": "Contacto"
+      "services": "Servicios",
+      "demos": "Portafolio",
+      "technology": "Tecnología",
+      "contact": "Contacto"
     },
-    "cta": "Cotizar Proyecto"
+    "cta": "Cotizar Proyecto",
+    "openMenu": "Abrir navegación",
+    "closeMenu": "Cerrar navegación",
+    "switchLanguage": "Cambiar a English"
   },
   "hero": {
     "badge": "Revolución Digital",
     "title_prefix": "Creando soluciones",
     "title_highlight": "Sin Límites",
     "description": "Desarrollo de software a medida, inteligencia artificial y automatización de flujos de trabajo. Transformamos tus ideas en realidades <span className=\"text-white font-bold\">escalables</span> y <span className=\"text-white font-bold\">eficientes</span>.",
-    "cta_primary": "Ver Servicios",
+    "cta_primary": "Explorar demos",
     "cta_secondary": "Agendar Llamada"
   },
   "services": {
@@ -30,12 +33,12 @@
         "description": "Implementación de LLMs y agentes autónomos para atención al cliente y análisis de datos."
       },
       {
-         "title": "Automatización n8n",
-         "description": "Optimización de flujos de trabajo empresariales conectando tus herramientas favoritas sin fricción."
+        "title": "Automatización n8n",
+        "description": "Optimización de flujos de trabajo empresariales conectando tus herramientas favoritas sin fricción."
       },
       {
-         "title": "Soluciones IoT",
-         "description": "Conectividad inteligente de hardware a nube, monitoreo en tiempo real y firmware embebido."
+        "title": "Soluciones IoT",
+        "description": "Conectividad inteligente de hardware a nube, monitoreo en tiempo real y firmware embebido."
       },
       {
         "title": "Consultoría Cloud",
@@ -48,31 +51,159 @@
     ]
   },
   "demos": {
-    "eyebrow": "EXPERIENCIAS INTERACTIVAS",
-    "title_prefix": "Proyectos",
-    "title_highlight": "demo",
-    "description": "Explorá nuestras demos en 3D y descubrí nuevas formas de visualizar, controlar y conectar tu negocio.",
+    "eyebrow": "DISEÑADO Y DESARROLLADO POR MIRUTEC",
+    "title_prefix": "Soluciones que",
+    "title_highlight": "puedes probar",
+    "description": "Explora aplicaciones para negocios, landing pages y experiencias en 3D. Recorre cada demo e imagina cómo podríamos adaptar una solución a tu negocio.",
     "badge": "Demo interactiva",
     "cta": "Explorar demo",
     "newTab": "Se abre en una nueva pestaña",
     "projects": {
+      "dental": {
+        "category": "SALUD · CLÍNICA DENTAL",
+        "description": "Recorre la clínica conceptual, solicita una cita de ejemplo y descubre cómo se organiza la agenda de recepción.",
+        "imageAlt": "Captura de la portada publicada de Lúmina Dental",
+        "tags": [
+          "Citas demo",
+          "Agenda",
+          "Recepción"
+        ]
+      },
+      "comercio": {
+        "category": "COMERCIO · CATÁLOGO DIGITAL",
+        "description": "Explora productos, compara opciones y prepara una cotización para revisarla desde el panel comercial de la demo.",
+        "imageAlt": "Captura del catálogo y la portada de NODO Comercio",
+        "tags": [
+          "Catálogo",
+          "Comparador",
+          "Cotizaciones"
+        ]
+      },
+      "miga": {
+        "category": "GASTRONOMÍA · RESTAURANTE",
+        "description": "Consulta la carta digital, personaliza un pedido de ejemplo y sigue su recorrido por la vista de cocina.",
+        "imageAlt": "Captura de la web de Miga Restaurante",
+        "tags": [
+          "Carta digital",
+          "Pedidos demo",
+          "Cocina"
+        ]
+      },
+      "hotel": {
+        "category": "HOSPITALIDAD · HOTEL",
+        "description": "Explora habitaciones, elige fechas y huéspedes, y recorre una solicitud de reserva desde la recepción del hotel demo.",
+        "imageAlt": "Captura de la portada de Sora Hotel",
+        "tags": [
+          "Habitaciones",
+          "Solicitudes",
+          "Recepción"
+        ]
+      },
+      "taller": {
+        "category": "SERVICIOS · TALLER AUTOMOTRIZ",
+        "description": "Prueba el recorrido de un vehículo: solicitud, diagnóstico, presupuesto de ejemplo y seguimiento del trabajo.",
+        "imageAlt": "Captura de la web de RUTA Taller Automotriz",
+        "tags": [
+          "Presupuestos",
+          "Seguimiento",
+          "Panel del taller"
+        ]
+      },
+      "inmobiliaria": {
+        "category": "INMUEBLES · GESTIÓN COMERCIAL",
+        "description": "Filtra propiedades ficticias, compara espacios y solicita una visita para explorar el seguimiento comercial de la demo.",
+        "imageAlt": "Captura del catálogo inmobiliario de UMBRAL",
+        "tags": [
+          "Propiedades",
+          "Visitas demo",
+          "Seguimiento"
+        ]
+      },
+      "estancias": {
+        "category": "TURISMO · ALQUILER TEMPORAL",
+        "description": "Elige un espacio, consulta fechas y precios, y prueba una reserva de ejemplo conectada al calendario del anfitrión.",
+        "imageAlt": "Captura de la portada de PAUSA Estancias",
+        "tags": [
+          "Disponibilidad",
+          "Reservas demo",
+          "Calendario"
+        ]
+      },
+      "landings": {
+        "category": "PRESENCIA DIGITAL · LANDING PAGES",
+        "description": "Tres maneras de presentar un negocio con una página sencilla: belleza, florería e interiores. Explora sus diseños y consultas simuladas.",
+        "imageAlt": "Captura de la colección de landing pages de Mirutec",
+        "tags": [
+          "ALBA",
+          "PÉTALO",
+          "NORTE"
+        ]
+      },
       "restaurant": {
         "category": "OPERACIONES · RESTAURANTES",
-        "description": "Un restaurante en movimiento: seguí pedidos, coordiná la cocina y explorá la atención por mesa en una simulación 3D.",
+        "description": "Sigue pedidos, coordina la cocina y explora la atención por mesa en una simulación 3D.",
         "imageAlt": "Captura del restaurante 3D de Mirutec con mesas, cocina y widgets de pedidos",
-        "tags": ["Simulación 3D", "Pedidos", "Atención por mesa"]
+        "tags": [
+          "Simulación 3D",
+          "Pedidos",
+          "Atención por mesa"
+        ]
       },
       "smarthome": {
         "category": "IoT · HOGAR INTELIGENTE",
-        "description": "Recorré una casa en 3D y explorá controles de iluminación, accesos e indicadores de consumo energético.",
+        "description": "Recorre una casa en 3D y explora controles de iluminación, accesos e indicadores de consumo energético.",
         "imageAlt": "Captura del hogar inteligente 3D de Mirutec con controles e indicadores de energía",
-        "tags": ["Casa 3D", "Iluminación", "Energía"]
+        "tags": [
+          "Casa 3D",
+          "Iluminación",
+          "Energía"
+        ]
       },
       "smartcar": {
         "category": "IoT · MOVILIDAD",
-        "description": "Explorá un vehículo eléctrico en 3D con telemetría simulada, controles del auto y un panel de diagnóstico.",
+        "description": "Explora un vehículo eléctrico en 3D con telemetría simulada, controles del auto y un panel de diagnóstico.",
         "imageAlt": "Captura del vehículo eléctrico 3D de Mirutec con telemetría, mapa y diagnóstico",
-        "tags": ["Vehículo 3D", "Telemetría", "Diagnóstico"]
+        "tags": [
+          "Vehículo 3D",
+          "Telemetría",
+          "Diagnóstico"
+        ]
+      }
+    },
+    "experience": "Explora en móvil y escritorio",
+    "filterLabel": "Filtrar proyectos por tipo",
+    "filters": {
+      "all": "Todos",
+      "business": "Aplicaciones para negocios",
+      "landings": "Landing pages",
+      "immersive": "3D e IoT"
+    },
+    "resultOne": "proyecto para explorar",
+    "resultMany": "proyectos para explorar",
+    "management": "Panel demo",
+    "disclaimer": "Demostraciones con datos ficticios. Las marcas y recorridos de ejemplo no representan clientes ni servicios reales en operación.",
+    "contact": {
+      "eyebrow": "TU NEGOCIO, TU PROPIA SOLUCIÓN",
+      "title": "¿Imaginas algo así para tu negocio?",
+      "description": "Cuéntanos qué necesitas y usemos estos ejemplos como punto de partida para definir tu proyecto.",
+      "cta": "Conversemos"
+    },
+    "landings": {
+      "title": "Una web sencilla. Tres formas de presentarte.",
+      "cta": "Ver la colección",
+      "examples": {
+        "alba": {
+          "category": "Salón de belleza",
+          "imageAlt": "Captura de la landing de belleza ALBA"
+        },
+        "petalo": {
+          "category": "Florería",
+          "imageAlt": "Captura de la landing floral PÉTALO"
+        },
+        "norte": {
+          "category": "Estudio de interiores",
+          "imageAlt": "Captura de la landing de interiores NORTE"
+        }
       }
     }
   },
@@ -80,23 +211,23 @@
     "title": "POTENCIADO POR TECNOLOGÍA DE CLASE MUNDIAL"
   },
   "contact": {
-      "title_prefix": "¿Listo para",
-      "title_highlight": "innovar?",
-      "description": "Cuéntanos sobre tu proyecto. Nuestro equipo de ingeniería analizará tus requerimientos y diseñará una solución a medida.",
-      "support": "Soporte Global 24/7",
-      "nda": "NDA Garantizado",
-      "form": {
-          "name": "Nombre",
-          "email": "Email",
-          "message": "Mensaje",
-          "name_placeholder": "John Doe",
-          "email_placeholder": "john@company.com",
-          "message_placeholder": "Detalles del proyecto...",
-          "submit": "Enviar Mensaje"
-      }
+    "title_prefix": "¿Listo para",
+    "title_highlight": "innovar?",
+    "description": "Cuéntanos sobre tu proyecto. Nuestro equipo de ingeniería analizará tus requerimientos y diseñará una solución a medida.",
+    "support": "Soporte Global 24/7",
+    "nda": "NDA Garantizado",
+    "form": {
+      "name": "Nombre",
+      "email": "Email",
+      "message": "Mensaje",
+      "name_placeholder": "John Doe",
+      "email_placeholder": "john@company.com",
+      "message_placeholder": "Detalles del proyecto...",
+      "submit": "Enviar Mensaje"
+    }
   },
   "footer": {
-      "rights": "Mirutec",
-      "tagline": "Designed for the Future."
+    "rights": "Mirutec",
+    "tagline": "Designed for the Future."
   }
 }

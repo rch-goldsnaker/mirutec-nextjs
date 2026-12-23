@@ -3,27 +3,24 @@
 import { useState, useEffect } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import Image from "next/image";
-import Link from "next/link";
+import type dictionary from "@/dictionaries/es.json";
+import type { LucideIcon } from "lucide-react";
 import DemoProjects from "./DemoProjects";
 import {
-  Cpu,
   Globe,
   ShieldCheck,
   ArrowRight,
   Menu,
   X,
   Code,
-  Database,
   Wifi,
-  Layers,
   Smartphone,
   Bot,
   Cloud,
   Workflow
 } from "lucide-react";
 
-// Dictionary type definition for better TS support (optional but good practice)
-type Dictionary = any; // simplified for now
+type Dictionary = typeof dictionary;
 
 const Navbar = ({ dict, lang }: { dict: Dictionary, lang: string }) => {
   const [isOpen, setIsOpen] = useState(false);
@@ -40,7 +37,7 @@ const Navbar = ({ dict, lang }: { dict: Dictionary, lang: string }) => {
   const toggleLang = () => {
     const newLang = lang === 'es' ? 'en' : 'es';
     const path = window.location.pathname.replace(`/${lang}`, `/${newLang}`);
-    window.location.href = path;
+    window.location.href = `${path}${window.location.search}${window.location.hash}`;
   }
 
   return (
@@ -77,7 +74,7 @@ const Navbar = ({ dict, lang }: { dict: Dictionary, lang: string }) => {
                 ))}
 
                 {/* Language Switcher */}
-                <button onClick={toggleLang} className="text-gray-300 hover:text-white transition-colors px-3 py-2 text-sm font-medium flex items-center gap-2 cursor-pointer">
+                <button onClick={toggleLang} aria-label={dict.nav.switchLanguage} className="text-gray-300 hover:text-white transition-colors px-3 py-2 text-sm font-medium flex items-center gap-2 cursor-pointer">
                   <Globe className="w-4 h-4" />
                   {lang.toUpperCase()}
                 </button>
@@ -93,7 +90,7 @@ const Navbar = ({ dict, lang }: { dict: Dictionary, lang: string }) => {
               </div>
             </div>
             <div className="-mr-2 flex lg:hidden">
-              <button onClick={() => setIsOpen(!isOpen)} className="text-gray-400 hover:text-white p-2">
+              <button onClick={() => setIsOpen(!isOpen)} aria-label={isOpen ? dict.nav.closeMenu : dict.nav.openMenu} aria-expanded={isOpen} aria-controls="mobile-navigation" className="text-gray-400 hover:text-white p-2">
                 {isOpen ? <X /> : <Menu />}
               </button>
             </div>
@@ -101,6 +98,7 @@ const Navbar = ({ dict, lang }: { dict: Dictionary, lang: string }) => {
         </div>
         {isOpen && (
           <motion.div
+            id="mobile-navigation"
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             className="lg:hidden bg-black/95 backdrop-blur-xl border-b border-white/10 overflow-hidden"
@@ -114,7 +112,7 @@ const Navbar = ({ dict, lang }: { dict: Dictionary, lang: string }) => {
               <div className="px-3 py-2">
                 <button onClick={toggleLang} className="text-gray-300 hover:text-white flex items-center gap-2">
                   <Globe className="w-4 h-4" />
-                  Cambiar a {lang === 'es' ? 'English' : 'Español'}
+                  {dict.nav.switchLanguage}
                 </button>
               </div>
             </div>
@@ -190,7 +188,7 @@ const Hero = ({ dict }: { dict: Dictionary }) => {
 
           <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
             <motion.a
-              href="#services"
+              href="#demos"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               className="group relative px-8 py-4 bg-white text-black rounded-full font-bold text-lg transition-all shadow-[0_0_40px_rgba(255,255,255,0.3)] hover:shadow-[0_0_60px_rgba(255,255,255,0.5)] overflow-hidden inline-block"
@@ -214,7 +212,7 @@ const Hero = ({ dict }: { dict: Dictionary }) => {
   );
 };
 
-const ServiceCard = ({ icon: Icon, title, description, index }: { icon: any, title: string, description: string, index: number }) => (
+const ServiceCard = ({ icon: Icon, title, description, index }: { icon: LucideIcon, title: string, description: string, index: number }) => (
   <motion.div
     initial={{ opacity: 0, y: 30 }}
     whileInView={{ opacity: 1, y: 0 }}
@@ -262,7 +260,7 @@ const Services = ({ dict }: { dict: Dictionary }) => {
           <p className="text-gray-400 max-w-2xl mx-auto text-lg">{dict.services.description}</p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {dict.services.items.map((s: any, i: number) => (
+          {dict.services.items.map((s, i) => (
             <ServiceCard key={i} title={s.title} description={s.description} icon={icons[i]} index={i} />
           ))}
         </div>
