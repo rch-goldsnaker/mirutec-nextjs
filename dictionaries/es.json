@@ -131,12 +131,12 @@
       },
       "landings": {
         "category": "PRESENCIA DIGITAL · LANDING PAGES",
-        "description": "Tres maneras de presentar un negocio con una página sencilla: belleza, florería e interiores. Explora sus diseños y consultas simuladas.",
+        "description": "Siete propuestas para belleza, flores, interiores, gimnasios, alojamientos y oficios. Explora sus diseños, selectores y consultas simuladas.",
         "imageAlt": "Captura de la colección de landing pages de Mirutec",
         "tags": [
-          "ALBA",
-          "PÉTALO",
-          "NORTE"
+          "7 landings",
+          "Next.js",
+          "Frontend"
         ]
       },
       "restaurant": {
@@ -189,7 +189,7 @@
       "cta": "Conversemos"
     },
     "landings": {
-      "title": "Una web sencilla. Tres formas de presentarte.",
+      "title": "Una web sencilla. Una identidad propia.",
       "cta": "Ver la colección",
       "examples": {
         "alba": {
@@ -203,6 +203,22 @@
         "norte": {
           "category": "Estudio de interiores",
           "imageAlt": "Captura de la landing de interiores NORTE"
+        },
+        "pulso": {
+          "category": "Gimnasio",
+          "imageAlt": "Captura de la landing PULSO para gimnasio"
+        },
+        "refugio": {
+          "category": "Alojamiento temporal",
+          "imageAlt": "Captura de la landing REFUGIO para alojamiento temporal"
+        },
+        "voltio": {
+          "category": "Electricista",
+          "imageAlt": "Captura de la landing VOLTIO para electricista"
+        },
+        "caudal": {
+          "category": "Gasfitería",
+          "imageAlt": "Captura de la landing CAUDAL para gasfitería"
         }
       }
     }

@@ -81,4 +81,8 @@ export const landingExamples = [
   { id: "alba", name: "ALBA", path: "/alba/" },
   { id: "petalo", name: "PÉTALO", path: "/petalo/" },
   { id: "norte", name: "NORTE", path: "/norte/" },
+  { id: "pulso", name: "PULSO", path: "/pulso/" },
+  { id: "refugio", name: "REFUGIO", path: "/refugio/" },
+  { id: "voltio", name: "VOLTIO", path: "/voltio/" },
+  { id: "caudal", name: "CAUDAL", path: "/caudal/" },
 ] as const;
