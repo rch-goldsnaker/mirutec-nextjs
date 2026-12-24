@@ -37,7 +37,7 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ## Portafolio de demostraciones
 
-La sección `#demos` reúne las siete aplicaciones de negocio, la colección de tres landing pages y los tres demos 3D anteriores. Incluye filtros por tipo de proyecto, capturas de las interfaces y enlaces a las webs públicas y a los paneles demo. Está disponible en `/es#demos` y `/en#demos`.
+La sección `#demos` reúne las siete aplicaciones de negocio, la colección de siete landing pages y los tres demos 3D anteriores. Las landings cubren belleza, florería, interiores, gimnasio, alojamiento temporal, electricista y gasfitería. Incluye filtros por tipo de proyecto, capturas de las interfaces y enlaces a las webs públicas y a los paneles demo. Está disponible en `/es#demos` y `/en#demos`.
 
 Los dominios y rutas se mantienen en `lib/demo-projects.ts`, los textos en `dictionaries/es.json` y `dictionaries/en.json`, y las capturas en `public/demos/`. La guía completa de enlaces y mantenimiento está en [docs/portfolio-demos.md](./docs/portfolio-demos.md).
 

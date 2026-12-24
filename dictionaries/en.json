@@ -131,12 +131,12 @@
       },
       "landings": {
         "category": "ONLINE PRESENCE · LANDING PAGES",
-        "description": "Three approaches to a simple business website: beauty, flowers, and interiors. Explore their designs and simulated inquiries.",
+        "description": "Seven concepts for beauty, flowers, interiors, gyms, short stays and local trades. Explore their designs, selectors and simulated inquiries.",
         "imageAlt": "Screenshot of the Mirutec landing page collection",
         "tags": [
-          "ALBA",
-          "PÉTALO",
-          "NORTE"
+          "7 landings",
+          "Next.js",
+          "Frontend"
         ]
       },
       "restaurant": {
@@ -189,7 +189,7 @@
       "cta": "Let's talk"
     },
     "landings": {
-      "title": "A simple website. Three ways to introduce yourself.",
+      "title": "A simple website. An identity of your own.",
       "cta": "View the collection",
       "examples": {
         "alba": {
@@ -203,6 +203,22 @@
         "norte": {
           "category": "Interior design studio",
           "imageAlt": "Screenshot of the NORTE interiors landing page"
+        },
+        "pulso": {
+          "category": "Gym",
+          "imageAlt": "Screenshot of the PULSO landing page for gym"
+        },
+        "refugio": {
+          "category": "Short-term rental",
+          "imageAlt": "Screenshot of the REFUGIO landing page for short-term rental"
+        },
+        "voltio": {
+          "category": "Electrician",
+          "imageAlt": "Screenshot of the VOLTIO landing page for electrician"
+        },
+        "caudal": {
+          "category": "Plumbing",
+          "imageAlt": "Screenshot of the CAUDAL landing page for plumbing"
         }
       }
     }
