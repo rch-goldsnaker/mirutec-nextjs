@@ -52,4 +52,4 @@ Se comprobaron los 21 destinos HTTPS del registro: once portadas de proyectos, s
 
 Se añadieron PULSO, REFUGIO, VOLTIO y CAUDAL, con capturas de sus interfaces y categorías en español e inglés. Lint, TypeScript y compilación de producción correctos. Las cuatro imágenes nuevas responden HTTP 200 a través de `next/image`. En navegador se comprobaron los siete ejemplos y sus enlaces, el filtro de landings y las dos traducciones, sin errores ni advertencias de consola. La cantidad de proyectos sigue siendo once: las siete landings pertenecen a una sola colección.
 
-La publicación de esta ampliación requiere desplegar primero `mirutec-demo-landings` en Dokploy. Comprobar las cuatro rutas nuevas antes de integrar esta rama en producción; su implementación está en el commit `0fdb901` del repositorio de landings.
+Las cuatro rutas nuevas se verificaron en `https://landing.mirutec.net/` con HTTP 200 y el título correspondiente; la galería publicada contiene los siete conceptos. Su implementación está en el commit `0fdb901` del repositorio de landings. Las futuras ampliaciones deben publicarse primero en Dokploy y comprobarse antes de actualizar este portafolio.
